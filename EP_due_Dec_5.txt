@@ -59,7 +59,7 @@ Timeline:
 (a) 
 Considerations of RE:
 - Request for re-establishment (RE) under A122; R136(1) needs to be filed within 2m of removal of cause of non-compliance, but at the latest within 1 yr of expiry of the unobserved time limit.
-- In this case, they failed to observe 4m period of the A94(3) comm - 11 NOV 2024 [EPO open]. We are within 1 yr of that date, so RE is still available.
+- In this case, they failed to observe 4m period of the A94(3) comm - 11 NOV 2024 [EPO open] AND 2m period for FP under A121; R135 [11 JAN 2025]. We are within 1 yr of 11 NOV 2024 date, so RE is still available.
 - Bankruptcy [financial problems] is considered an accepted ground under R136(2) based on which the RE request must be filed. 
 - Evidence supporting the grounds should be collected by Applicant and may be filed later than RE request itself to substantiate the grounds - T 324/90.
 - Applicant should:
@@ -70,7 +70,12 @@ Considerations of RE:
 - EPO will communicate decision to applicant - R136(4)
 
 Issue of renewal fees:
+- 3rd year RF was due on 31 MAY 2024
+- it can still be paid in the 6m grace window of R51(2) with additional fee: 31 MAY [doesnt matter if EPO open or not] + 6m [de ultimo ad ultimo; R51(2)] -> 30 NOV 2024 [EPO closed] -> R134(1) -> 2 DEC 2024.
 
+Joint consequence:
+- FP time limit for A94(3) comm AND renewal fee + additional fee 6m window missed. These are two independent time limits and RE request has to be filed in respect of each unobserved time limit - J 26/95 and RE fee has to be paid in respect of each request. 
+- R51(4) scenarios dont apply because 6m extension for renewal fee fell before loss of rights comm.
 
 ----------------------------
 
