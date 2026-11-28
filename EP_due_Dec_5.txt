@@ -18,17 +18,19 @@ Timeline:
 
 - R142(1) provides for interruption of proceedings in the event of death of the Applicant.
 - In this case, the Applicant had a duly appointed representative - A134(1). 
-- This person is automatically authorised to act before the EPO under A134(5).
+- This person is automatically authorised to act before the EPO under A134(5); R152(8)
 - R142(1), last sentence, makes it clear that proceedings shall only be interrupted on application by the duly appointed representative.
 - Moreover, R152(9) makes it clear that an authorisation shall NOT terminate upon the death of the person who gave it.
-- So: the acts performed by the EP attorney before the heirs stepped in are in line with the EPC.
+- So: the acts performed by the EP attorney before the heirs stepped in are in line with the EPC if there is nothing specifying termination of authorisation in the authorisation itself.
 - Fees have been paid and translations are filed. R71a(1) requirements are met and decision to grant was issued.
 - The heirs reacted 2 months after R71a(1) fulfillment. This means mention of grant was likely already published in the Bulletin. 
-- Part IV of EPC proceedings is therefore concluded. We are dealing with a live patent at the time of heirs' reaction.
-- There are no proceedings to speak of - new appointed representative does not have power to act on anything to do with the granted patent right now. 
-- Heirs are presumably successors in title and have right to EP patent under A60.
+- Part IV of EPC proceedings is therefore likely concluded. We are dealing with a live patent at the time of heirs' reaction.
+- Heirs are presumably successors in title and have right to EP patent under A60; A74 [national law for EP app as object of property].
 - They cannot oppose their own patent - A99(1); G 9/93
 - They can file a request for limitation or revocation under A105a.
+- If the mention of grant was not yet published in the Bulletin, they can still file a divisional under A76; R36; GL A-IV 1.1.1; G 1/09; or
+- they can try to file amendments under R137(3) and hope for Exam Div. discretion to allow them by resuming examination proceedings under R71a(2).
+- If the late amendments are minor, Exam Div. will likely allow them - G 7/93.
 
 
 ----------------------------
