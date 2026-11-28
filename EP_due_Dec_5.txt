@@ -1,0 +1,106 @@
+Question 1
+H11-12 (Selection)							(6 points)
+
+
+The applicant dies unexpectedly. 
+
+The European patent attorney instructed by the applicant had considerably restricted the claims while the applicant was still alive, and four weeks after the applicant's death he pays the fees for grant and publishing and files the required translations of the claims, in accordance with Rule 71(3) EPC. 
+
+In a letter filed with the EPO two months later, the heirs duly withdraw the authorisation of the representative and appoint a new representative, who states in an appended letter that with the applicant's death the declaration of consent to the wording of the patent is invalid and the proceedings have been interrupted.
+
+Legal position?
+
+Timeline:
+- Claims narrowed by attorney;
+- Applicant dies;
+- 4 weeks after death, R71(3) acts performed by attorney;
+- 2 months after R71(3), authorisation withdrawn.
+
+- R142(1) provides for interruption of proceedings in the event of death of the Applicant.
+- In this case, the Applicant had a duly appointed representative - A134(1). 
+- This person is automatically authorised to act before the EPO under A134(5).
+- R142(1), last sentence, makes it clear that proceedings shall only be interrupted on application by the duly appointed representative.
+- Moreover, R152(9) makes it clear that an authorisation shall NOT terminate upon the death of the person who gave it.
+- So: the acts performed by the EP attorney before the heirs stepped in are in line with the EPC.
+- Fees have been paid and translations are filed. R71a(1) requirements are met and decision to grant was issued.
+- The heirs reacted 2 months after R71a(1) fulfillment. This means mention of grant was likely already published in the Bulletin. 
+- Part IV of EPC proceedings is therefore concluded. We are dealing with a live patent at the time of heirs' reaction.
+- There are no proceedings to speak of - new appointed representative does not have power to act on anything to do with the granted patent right now. 
+- Heirs are presumably successors in title and have right to EP patent under A60.
+- They cannot oppose their own patent - A99(1); G 9/93
+- They can file a request for limitation or revocation under A105a.
+
+
+----------------------------
+
+
+Question 2
+H11-14 (Selection)	(EQE - 15 points)
+
+You are a European patent attorney and have today, 11 March 2025, been asked how a client's patent application may be saved in the following situation: 
+The European patent application was duly filed on 8 May 2022 without any priority claim, and the request for examination was duly filed. On 11 July 2024, the Examining Division issued a communication pursuant to Article 94(3) EPC inviting your client to file his observations within a period of four months. It was not possible for your client to file a reply as bankruptcy proceedings were initiated against him on 5 December 2023 and he was barred from proceeding with this application. 
+In a communication dated 21 June 2024 the applicant's attention was drawn to Article 86(1) and Rule 51(2) EPC. In a communication dated 18 December 2024 your client was informed that the European patent application was deemed to have been withdrawn pursuant to Article 94(4) EPC.
+On 10 March 2025 the bankruptcy proceedings were terminated and your client was no longer barred from proceeding with the application. 
+(a) Is there a way to save the application?
+(b) What would be your answer if the bankruptcy proceedings did not bar your client from proceeding with the application?
+
+----------------------------
+
+
+Question 3
+H11-15 	(EQE - 4.5 points)
+
+(a) If you receive an invitation from the Examining Division of the European Patent Office to provide information on prior art taken into consideration in national or regional patent proceedings and concerning an invention to which the European patent application relates, do you have to reply?
+What are the consequences of not replying?
+(b) If you reply, do you have to include prior art cited in proceedings for:
+a corresponding ES utility model application?
+a corresponding AU patent application?
+a corresponding OA utility certificate application?
+
+----------------------------
+
+
+Question 4
+H11-22 (EQE - 6 points) 
+
+The Examining Division decided to refuse a European patent application. The decision dated 9 December 2024 was sent by the EPO to the representative of the applicant without a written communication of the possibility of appeal. On 11 March 2025, the applicant instructs his representative to file an appeal. 
+Would such an appeal be admissible? 
+
+
+----------------------------
+
+
+Question 5
+H11-23		(EQE - 6 points)
+
+
+A medium-sized firm with its principal place of business in Andorra asks you to represent it in opposition proceedings in which it is the opponent and has been represented until now by another attorney's office. The language of proceedings is German. At the same time, you are informed that in about two months' time oral proceedings under Article 116(1) EPC will be held and that an Italian technical specialist employed by the firm, who has a good command of English, would also like to take part in them.
+(a) You receive no official authorisation in writing from your client prior to the oral proceedings.
+Can you still take part in the proceedings as representative?
+(b) Can your client's employee also take part in the proceedings? If so, in what capacity?
+
+----------------------------
+
+
+
+
+Question 6
+H12-05 (Selection)	(EQE - 8 points) 
+
+
+Ms Sumo filed a Japanese patent application in her name on 10 October 2023. On 4 October 2024 she prepared the request for grant of a European patent claiming priority from the Japanese patent application. In this request Ms Sumo stated that the priority application was a Japanese patent application and indicated the filing date and filing number of the earlier application. The European patent application is a complete translation in English of the Japanese patent application. In order to send this request to the EPO in Munich, Ms Sumo delivered it on the same day without a priority document to UPS, a delivery service, in Japan for delivery by airmail as registered mail. 
+Earlier today, 16 December 2024, you received a fax letter from Ms Sumo together with a copy of the EPO's confirmation of receipt, which indicates as date of receipt 31 October 2024.
+Is the priority claim valid? If so, are there any further steps to be taken in this respect?
+
+----------------------------
+
+
+
+
+Question 7
+H12-06 (EQE - 7.5 points)
+
+You are representing Mr. A who has filed a European patent application. In a communication C1 pursuant to Article 94(3) and Rule 71(1) EPC, dated 25 June 2024, you were invited to file observations and amendments to the application within a period of four months. On 25 October 2024 you requested a two-month extension of this period. The request was granted. On 18 December 2024, you requested a further extension of one month, because due to the applicant's Christmas holidays you would not have the information necessary to reply to the communication in due time. This further request was rejected in a communication C2 dated 8 January 2025. The ensuing loss of rights was noted in a communication C3 dated 22 January 2025.
+(a) What is the legal status of the application today, 11 March 2025, and what would you do to save the application?
+(b) Would an appeal against the rejection dated 8 January 2025 be admissible?
+(c) Can you have the finding as to the loss of rights reviewed by a Board of Appeal?
