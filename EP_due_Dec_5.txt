@@ -46,6 +46,32 @@ On 10 March 2025 the bankruptcy proceedings were terminated and your client was 
 (a) Is there a way to save the application?
 (b) What would be your answer if the bankruptcy proceedings did not bar your client from proceeding with the application?
 
+
+Timeline:
+- DoF @ 8 MAY 2022
+- Bankruptcy bar @ 5 DEC 2023
+- Renewal fee comms @ 21 JUN 2024
+- A94(3) @ 11 JUL 2024
+- A94(4) @ 18 DEC 2024
+- Removal of cause of non-compliance @ 10 MAR 2025
+- TODAY @ 11 MAR 2025
+
+(a) 
+Considerations of RE:
+- Request for re-establishment (RE) under A122; R136(1) needs to be filed within 2m of removal of cause of non-compliance, but at the latest within 1 yr of expiry of the unobserved time limit.
+- In this case, they failed to observe 4m period of the A94(3) comm - 11 NOV 2024 [EPO open]. We are within 1 yr of that date, so RE is still available.
+- Bankruptcy [financial problems] is considered an accepted ground under R136(2) based on which the RE request must be filed. 
+- Evidence supporting the grounds should be collected by Applicant and may be filed later than RE request itself to substantiate the grounds - T 324/90.
+- Applicant should:
+- request RE in writing - A122(1); R136(1)
+- pay RE fee - R136(1), A2(1).13 RFeesEPC for each omitted act
+- prove all due care and state date of removal of cause of non-compliance as 10 MAR 2025 and providing above-discussed evidence of financial problems - R136(2); J 22/88
+- if RE allowed, deemed withdrawal will be deemed to not have happened - A122(3)
+- EPO will communicate decision to applicant - R136(4)
+
+Issue of renewal fees:
+
+
 ----------------------------
 
 
