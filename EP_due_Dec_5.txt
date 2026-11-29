@@ -131,6 +131,29 @@ A medium-sized firm with its principal place of business in Andorra asks you to 
 Can you still take part in the proceedings as representative?
 (b) Can your client's employee also take part in the proceedings? If so, in what capacity?
 
+General considerations:
+- Applicant is not resident or national of EPC CS.
+- Thus, needs professional representation under A133(2) for the opposition procedure.
+- Language of proceedings is German. But any party to oral proceedings under A116 may use an official EPO language other than language of proceedings provided they give at least 1m notice or provide for interpretation into that language - R4(1).
+- English is official language of EPO - A14(1) - and thus falls into remit of R4(1).
+- So there is still time to request for Applicant to use English at the oral proceedings and this request will most likely be granted.
+
+(a)
+- Change of representative between members of not the same association will usually require express authorisation to be filed with the EPO - R152(1); GL A VIII 1.6.
+- However, I am EP attorney on list of A134(1); A134(5).
+- So, the oral proceedings will likely take place and authorisation will be asked to be filed by the EPO at the end of proceedings - GL EPO
+
+(b)
+- Yes, he can take part as an accompanying person.
+- Need to file request to that end, indicate the person's qualification and expertise to speak on the matter, file it sufficiently in advance of the OPs and make sure submissions are made under the continuing responsibility and control of the prof. rep - GL E-III 8.5
+- He will be able to make submissions in English if we ask ahead of time as discussed already above.
+- EPO still has ultimate discretion to allow them to speak - G 4/95; G 2/94.
+
+
+
+
+
+
 ----------------------------
 
 
