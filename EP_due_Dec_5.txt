@@ -90,6 +90,18 @@ a corresponding ES utility model application?
 a corresponding AU patent application?
 a corresponding OA utility certificate application?
 
+(a)
+- The applicant is required to provide information on prior art concerning the invention to which the EP app relates under A124(1) and R141(3).
+- Consequence of not replying is deemed withdrawal of the EP app - A124(2)
+- Yes, you have to reply.
+
+(b) 
+- Such a request may extend also to utility models and utility certificates filed in EPC CSs - A140 referring to A124.
+- so:
+- ES [CS] utility model - must be provided;
+- AU [non-CS] patent app - must be provided;
+- OA [non-CS] utility certificate - must not be provided.
+
 ----------------------------
 
 
@@ -99,7 +111,14 @@ H11-22 (EQE - 6 points)
 The Examining Division decided to refuse a European patent application. The decision dated 9 December 2024 was sent by the EPO to the representative of the applicant without a written communication of the possibility of appeal. On 11 March 2025, the applicant instructs his representative to file an appeal. 
 Would such an appeal be admissible? 
 
-
+- Decision is dated 9 DEC 2024. 
+- Appeal has to be filed within 2m of notification of decision - A108. 
+- Grounds have to be filed within 4m of notification of decision - A108.
+- Under R111(2), the Applicant may not invoke the omission of a written communication informing the applicant of the possibility of appeal. - T 42/84.
+- The filed appeal is not admissable as it is filed too late.
+- The only remedy is to apply for RE under A122, R136(3) if all due care is proven. 
+- Misinterpreting the EPC is not enough for due care though.
+- Two RE fees will have to be paid - A2(1).13 RFeesEPC as notice of appeal and filing grounds of appeal are missed.
 ----------------------------
 
 
