@@ -149,23 +149,39 @@ General considerations:
 - He will be able to make submissions in English if we ask ahead of time as discussed already above.
 - EPO still has ultimate discretion to allow them to speak - G 4/95; G 2/94.
 
-
-
-
-
-
 ----------------------------
-
-
-
 
 Question 6
 H12-05 (Selection)	(EQE - 8 points) 
 
 
-Ms Sumo filed a Japanese patent application in her name on 10 October 2023. On 4 October 2024 she prepared the request for grant of a European patent claiming priority from the Japanese patent application. In this request Ms Sumo stated that the priority application was a Japanese patent application and indicated the filing date and filing number of the earlier application. The European patent application is a complete translation in English of the Japanese patent application. In order to send this request to the EPO in Munich, Ms Sumo delivered it on the same day without a priority document to UPS, a delivery service, in Japan for delivery by airmail as registered mail. 
+Ms Sumo filed a Japanese patent application in her name on 10 October 2023. On 4 October 2024 she prepared the request for grant of a European patent claiming priority from the Japanese patent application. In this request Ms Sumo stated that the priority application was a Japanese patent application and indicated the filing date and filing number of the earlier application. The European patent application is a complete translation in English of the Japanese patent application. 
+
+In order to send this request to the EPO in Munich, Ms Sumo delivered it on the same day without a priority document to UPS, a delivery service, in Japan for delivery by airmail as registered mail. 
+
 Earlier today, 16 December 2024, you received a fax letter from Ms Sumo together with a copy of the EPO's confirmation of receipt, which indicates as date of receipt 31 October 2024.
+
 Is the priority claim valid? If so, are there any further steps to be taken in this respect?
+
+Fundamental considerations:
+- Japan is party to Paris Convention
+- Same Applicant (person); Ms Sumo - A87(1)
+- EP is complete translation of JP, so same invention - A87(1)
+- Issue remains whether 12m period of A87(1) was met.
+
+Declaration of priority:
+- Request for Grant form can be used to declare priority - R41(2)(g)
+- Date, file no., and country of filing would have been indicated under R52(2)
+- So declaration of priority under A88(1) is, in principle, valid - GL A-III, 6.5
+
+Copy of priority document:
+- Certified copy of JP needs to be provided within 16m of prio date:
+- 10 OCT 2023 + 16m [R131(4)] -> 10 FEB 2025 [EPO open]
+- Today there is still time to act and file the certified copy under R53(1)
+- Just need to declare that EP is a complete translation of JP into English; no need to file a translation as such - R53(3)
+
+
+
 
 ----------------------------
 
