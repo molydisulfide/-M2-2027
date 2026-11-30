@@ -177,10 +177,23 @@ Declaration of priority:
 Copy of priority document:
 - Certified copy of JP needs to be provided within 16m of prio date:
 - 10 OCT 2023 + 16m [R131(4)] -> 10 FEB 2025 [EPO open]
+- It has not yet been provided.
 - Today there is still time to act and file the certified copy under R53(1)
 - Just need to declare that EP is a complete translation of JP into English; no need to file a translation as such - R53(3)
 
+On the issue of filing date:
+- Question remains what date of filing under A80 will be accorded to EP and whether that is within 12m period of A87(1).
+- To get a filing date under R40(1), we need a declaration that patent is sought (Request for Grant form is enough for that); need a description (complete translation of JP is enough for that); and need means of contacting Applicant (Request for Grant form is enough for that). So those requirements are met, in principle.
+- Munich is a filing office of the EPO - R35(1)
+- EP apps can be filed on paper by postal services - R2(1)
+- Munich office received EP after expiry of 12m period of A87(1).
+- However, R133(1) may be invoked to show that the registered mail was sent within 12m period by being delivered to a recognized postal service provider - Dec. Pres. 2015 A29. UPS is such recognized provider.
+- This legal fiction is applied if a document received late was delivered to a recognised postal service provider at least five days before expiry of the time limit and was received no later than three months after expiry of the time limit, and it will be deemed to have been received in due time under Rule 133.  - GL E-VIII, 1.7
+- From documents outside Europe, it must have been sent by airmail and also registered post - this applies here - Dec. Pres. 2015 A29.
+- 4 OCT 2024 is the date of mailing which is at least five days before expiry of 12m prio period.
+- 31 OCT 2024 is within 3m of expiry of 12m prio period.
 
+- The priority claim is valid.
 
 
 ----------------------------
