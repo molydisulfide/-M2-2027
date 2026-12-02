@@ -195,11 +195,7 @@ On the issue of filing date:
 
 - The priority claim is valid.
 
-
 ----------------------------
-
-
-
 
 Question 7
 H12-06 (EQE - 7.5 points)
@@ -208,3 +204,22 @@ You are representing Mr. A who has filed a European patent application. In a com
 (a) What is the legal status of the application today, 11 March 2025, and what would you do to save the application?
 (b) Would an appeal against the rejection dated 8 January 2025 be admissible?
 (c) Can you have the finding as to the loss of rights reviewed by a Board of Appeal?
+
+
+Timeline:
+- A94(3) @ 25 JUN 2024 - 4m deadline
+- 2m extension requested @ 25 OCT 2024 - granted by EPO
+- 1m extension requested @ 18 DEC 2024 - refused by EPO
+- Refusal communicated @ 8 JAN 2025
+- Loss of rights comm @ 22 JAN 2025
+- TODAY: 11 MAR 2025
+
+(a) 
+- The first extension granted under R132(2) brought the total period set to reply to A94(3) comm. to 6m.  This is acceptable under R132(2).
+- However, the second extension would have brought the period to over 6m. This is only allowed in exceptional circumstances, e.g., serious illness - OJ 1989 180.
+- Christmas holidays are not a sufficient reason for such an exceptional circumstance.
+- For the second extension, the reasons for requesting extension need to show convincingly that a reply in the period previously set will not be possible. This seems unlikely in this case as there is still another week left of the first extension.
+- So the extension refusal dated 8 JAN 2025 is in line with the EPC - GL E-VIII 1.6.1
+
+
+
