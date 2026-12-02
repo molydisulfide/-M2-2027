@@ -220,6 +220,20 @@ Timeline:
 - Christmas holidays are not a sufficient reason for such an exceptional circumstance.
 - For the second extension, the reasons for requesting extension need to show convincingly that a reply in the period previously set will not be possible. This seems unlikely in this case as there is still another week left of the first extension.
 - So the extension refusal dated 8 JAN 2025 is in line with the EPC - GL E-VIII 1.6.1
+- The application would have been deemed withdrawn under A94(4) on failing to respond to the A94(3)/R71(1) comm by 25 Dec 2024 [EPO closed] -> [R134(1)] -> by 2 JAN 2025.
+- Loss of rights ensues directly on expiry of that period - J 4/86, GL A-III 16.2 - so as of 2 JAN 2025 app is deemed withdrawn and remains so today on 11 MAR 2025.
+- Further processing FP under A121, R135(2) needs to be requested within 2m of R112(1) communication.
+- So by 22 JAN 2025 + 2m [R131(4)] = 22 MAR 2025 [EPO off; Sat] -> [R134(1)] -> 24 MAR 2025.
+- Need to pay FP fee etc
+
+(b) 
+- An appeal against this type of interlocutory decision, e.g., decision not to grant extension during prosecution, is not allowable unless it is appealed together with the final decision that terminates proceedings - A106(2)
+- Need to ask for a decision based on the R112(1) comm within 2m of issuance - R112(2). That decision is then appealable because it adversely affects the Applicant.
+
+(c) 
+- Only together with the final decision - A106(2).
+
+
 
 
 
