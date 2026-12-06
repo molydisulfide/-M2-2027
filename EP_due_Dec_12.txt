@@ -1,0 +1,97 @@
+Question 1
+H13-07	(7 points)
+
+
+Three weeks ago, you received a registered letter containing an invitation from the EPO to pay five further search fees for a client's European patent application.
+Your client is a small inventor who is currently negotiating with a large multinational company for the purchase of his inventions; the multinational has agreed to pay all necessary costs to protect the inventions, but will only make the money available in three months' time.
+The inventor lacks the funds to pay the search fees. Although he requested earlier payment, the multinational company refused.
+Several applications for bank loans have also been refused due to his severe financial difficulties.
+What can be done to prosecute the inventions, and what would you advise?
+
+- Finding of non-unity triggers R64(1) invitation to pay further search fees within 2m of the communication.
+- We got comm 3 weeks ago so there is still time to act.
+- We have no money to pay. It seems we have no money to pay even 80 % of the fee and argue/hope under A8 RFeesEPC for "short amount lacking", such as about 20 % - T 130/82.
+- We will likely not have money available by end of 2m period of FP. So FP will not be possible because we cannot complete omitted act of paying the search fees - A121; R135
+- There seems to be "due care" provable in trying to obtain funds in a position of financial difficulty. 
+- We should be able to use J 22/88 and state all the grounds and facts necessary to request RE under A122; R136(2).
+- We can apply for RE, complete the omitted act [in this case the omitted act is FP!!!], i.e., paying the FP fees and requesting FPs and completing omitted act of search fee payment once we have money and we also pay RE fee A122(1); R136(1); A2(1).13 RFeesEPC.
+- Another option is to file a divisional application now for each of the other inventions as late as possible into pendency, i.e., in about 1 month and 1 week of the app still pending - A76; R36; G 1/09. Divisionals will have to be filed eventually anyway to pursue each invention to grant.
+- This will trigger search fees due for the divisionals within 1m of filing - so in about 2m and 1 week. Maybe we can get funds until then or pay at leasdt 80 % under A8 RFeesEPC and pay the rest later without having the divisionals be deemed withdrawn. 
+- But safest is to just do RE within 1y of expiry of unobserved time limit and argue removal of cause of non-compliance ended with getting money from the multinational under R136(1).
+
+
+----------------------------
+
+Question 2
+H13-08 (Selection)	(5 points)
+
+Applicant D is a resident of Canada. On 11 April 2025, he dispatches by airmail a European patent application EP1 claiming priority of his earlier Canadian application CA1, filed on 12 April 2024. The documents are addressed to the EPO in The Hague. 
+On 14 April 2025, a volcano in Iceland erupted producing so much ash in the air that flights throughout Europe were cancelled. After several days, flights were resumed and the documents reached the EPO in The Hague on 28 April 2025. Subsequently, a notice appeared in the June edition of the Official Journal, indicating that there was a dislocation in the postal delivery to the Netherlands from 13 April 2025 to 29 April 2025, and that periods expiring during the dislocation were extended to 30 April 2025. 
+(a) Can the European patent application EP1 validly claim priority of the earlier Canadian application CA1?
+(b) What requests must be filed and where?
+(c) What will be the filing date of the European application?
+
+----------------------------
+
+Question 3
+H13-09 (Selection)	(4 points)
+
+In the course of examination proceedings the EPO sets a period which expires on 18 May (2026). The applicant responds to the communication and, according to his acknowledgement of receipt, the response was received by the EPO on 18 May. He receives an official Rule 112(1) EPC communication that his response arrived on 19 May and that as a consequence, by virtue of Article 94(4) EPC, the application is deemed withdrawn. 
+What can the applicant do?
+
+----------------------------
+
+Question 4
+H14-03 	(9 points) 
+
+A Swiss applicant would like to entrust the payment of the renewal fees for his European patent application to a renewal fee agency. He asks your advice to help him choose between PATPAY, located in the United States, and BIENPAYE, located in France. 
+Will the EPO accept payments by these agencies? Would the agencies need to be authorized? 
+What would happen if: 
+(a)  the patent application is deemed to be withdrawn before the due date of the renewal fee, but the renewal fee is nevertheless paid? 
+(b)  the agency duly paid the renewal fee, but omitted to indicate the application number for the payment? 
+(c)  the agency gave an order to their local bank 12 days before the due date, but due to a delay in transmission the funds only entered the EPO bank account 2 days after the due date? 
+
+----------------------------
+
+Question 5
+H14-16 (Selection)	(EQE - 9 points)
+
+
+An applicant's written request for grant of a European patent includes a request for examination under Rule 70(1) EPC, and the applicant has paid the examination fee on filing.
+In which of the following instances is the examination fee refundable, and why? 
+(a) The application is filed with a national Office but not forwarded to the EPO in due time.
+(b) The application is validly withdrawn as soon as the European search report and the search opinion is received.
+(c) The application is validly withdrawn within the period set in the first communication from the Examining Division.
+(d) Before the European search report is sent, the application is refused by final decision under Article 90(5) EPC following failure to correct formal deficiencies in due time.
+(e) The application is deemed to be withdrawn under Rule 70(3) EPC because the applicant fails to reply in due time to an invitation of the EPO.
+(f) The applicant having stated that he wishes to proceed further with his application but before examination has commenced, the application is deemed to be withdrawn following failure to pay the renewal fees for the third patent year?
+
+----------------------------
+
+Question 6
+H14-19 (EQE - 7.5 points)
+
+
+A European patent application was filed on 25 March 2022. The mention of the grant will be published on 11 March 2026. Today is 3 March 2026.
+(a) When was the last day for validly paying the renewal fee for the fourth year? Up to what date could the fee have been paid with surcharge?
+(b) May a Contracting State impose a national renewal fee for the year in which the mention of the grant was published?
+(c) To whom should the renewal fee for the fifth year be paid? Until when can the renewal fee for the fifth year be paid? 
+
+----------------------------
+
+Question 7
+H14-24 (Selection)	(4.5 points)
+
+The period for payment of the examination fee for a European patent application expires on 24 August. On 10 September the applicant realises that she did not pay the fee. Subsequently, the applicant files an automatic debit order via Central Fee Payment. 
+Will the examination fee be considered validly paid?
+
+----------------------------
+
+Question 8
+2013 Paper D1 - QUESTION 6	(7 points)
+
+Your client's international application PCT-A is pending before the EPO as ISA. PCT-A contains independent claims 1 and 2. The EPO sent an invitation dated 7 January 2025 to pay a further search fee in respect of the invention of claim 2. Your client duly submitted a debit order via Online fee Payment for the further search fee for claim 2. On 22 January 2025, the EPO informed your client by email of a shortfall in his deposit account. Your client replenished the deposit account with € 3.000 on 17 February 2025. No further actions were taken by today, 11 March 2025.
+a) Will the international search report cover both inventions?
+b) Will the EPO disregard any unsearched claims after entry into the European regional phase?
+
+
