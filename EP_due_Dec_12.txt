@@ -139,4 +139,23 @@ Your client's international application PCT-A is pending before the EPO as ISA. 
 a) Will the international search report cover both inventions?
 b) Will the EPO disregard any unsearched claims after entry into the European regional phase?
 
+Timeline:
+- Invite to pay further search fee @ 7 JAN 2025
+- Shortfall notice @ 22 JAN 2025
+- 3000 EUR replenishment @ 17 FEB 2025
+- Today = 11 MAR 2025
 
+(a)
+- additional international search fee before the EPO = 1,885 EUR - Annex D, PCT Rule 40.2
+- so 3000 EUR replenishment will be sufficient to automatically debit the search fee once account is replenished.
+- information by email from the EPO in line with provisions of ADA 7.4.1
+- additioanl search fee needs to be paid within 1m of invitation to pay - R40.1(ii) PCT, R40.2 PCT; A17.3
+- 7 JAN 2025 + 1m [R80.2] -> 7 FEB 2025 [EPO open]
+- Too late today to pay the search fee. 
+- no provisions in PCT for FP or missing a fee payment
+- doesnt seem that force majuere provisions of R82quater PCT apply here.
+- ISR will only be established for claim 1.
+
+(b) 
+- EPO will send out R164(2) comms on EP entry informing applicant that search fees can be paid within 2m of comm. in respect of any inventions that had not been searched in the international phase.
+- Even said fee is not paid in time, the EPO will disregard the claims pertaining to inventions for which the search fee had not been paid and invite the applicant to limit application to the searched invention - R164(2)(c)
