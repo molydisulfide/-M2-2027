@@ -31,6 +31,38 @@ On 14 April 2025, a volcano in Iceland erupted producing so much ash in the air 
 (b) What requests must be filed and where?
 (c) What will be the filing date of the European application?
 
+Timeline:
+- CA1 filed @ 12 APR 2024 
+- EP1 mailed @ 11 APR 2025
+- Volcano erupts @ 14 APR 2025
+- EP1 reaches The Hauge @ 28 APR 2025
+- Dislocation in NL declared between 13–29 APR 2025
+- Periods extended to 30 APR 2025
+
+General considerations:
+- Anyone can file EP app. Even though Applicant not resident of EPC CS, the they can file the application from abroad - A58; A133(1)(2)
+- Filing by mail is allowed - R2(1)
+- The Hague is EPO filing office - A75(1); R35(1)
+
+(a) 
+- Prio period of A87(1) is included in the provisions of R133.
+- Prio period expires 14 APR 2025 [R134(1)]
+- Documents evidently eventually reached the EPO within 3m of expiry of priority period.
+- However, EP1 only reached mail provider not before 5d before expiry of priority period. So R133 cannot be used
+- However, R134(2) applies because a general dislocation was declared in NL. 
+- Dislocation was declared starting Apr 13th, while prio period expired Apr 14th - counts under R134(5), first sentence.
+- Then mailing needs to be effected at the latest 5d after end of disclocation - R134(5) - fulfilled
+
+(b) 
+- EPO knows facts of dislocation as they published an OJ about it - OJ 2015 A61.
+- Applicant needs to only provide evidence of mailing dates and a reasoned request for legal fiction that documents have been received in time - OJ 2020 A74 and A123.
+
+(c) DoF under A80; R40(1) will be the date the documents reached the EPO, i.e., 28 APR 2025 - GL E-VIII 1.7
+
+
+
+
+
 ----------------------------
 
 Question 3
