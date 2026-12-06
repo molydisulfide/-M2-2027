@@ -59,10 +59,6 @@ General considerations:
 
 (c) DoF under A80; R40(1) will be the date the documents reached the EPO, i.e., 28 APR 2025 - GL E-VIII 1.7
 
-
-
-
-
 ----------------------------
 
 Question 3
@@ -70,6 +66,12 @@ H13-09 (Selection)	(4 points)
 
 In the course of examination proceedings the EPO sets a period which expires on 18 May (2026). The applicant responds to the communication and, according to his acknowledgement of receipt, the response was received by the EPO on 18 May. He receives an official Rule 112(1) EPC communication that his response arrived on 19 May and that as a consequence, by virtue of Article 94(4) EPC, the application is deemed withdrawn. 
 What can the applicant do?
+
+- If he has acknowledgement of receipt, burden of proof shifts to EPO to prove that documents were in fact received late - J 20/85
+- Contact EPO and ask to clarify facts of the matter - T 1059/13
+- In parallel, request decision under R112(2), providing details of the case and argumentation.
+- Even if EPO does not continue exam procedure after reviewing facts, such a decision is then appealable - GL E-VIII 1.9.3
+- As an AUX, apply for FP and request refund of FP fee - GL E-VIII 1.9.3
 
 ----------------------------
 
