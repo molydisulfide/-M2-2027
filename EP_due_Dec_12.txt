@@ -119,6 +119,17 @@ H14-24 (Selection)	(4.5 points)
 The period for payment of the examination fee for a European patent application expires on 24 August. On 10 September the applicant realises that she did not pay the fee. Subsequently, the applicant files an automatic debit order via Central Fee Payment. 
 Will the examination fee be considered validly paid?
 
+- If examination fee not paid in time, app considered withdrawn under A94(2).
+- Applicant can request FP under A121; R135 by paying examination fee and FP fee within 2m of the 112(1) comm.
+- This remedy is available in this situation.
+
+Regarding the automatic debit situation:
+- A7(3) RFeesEPC, ADA 7.5.1 provide the conditions for a late fee being considered as having been validly paid. 
+- The current situation does not apply because the payment was set up two weeks after the examination fee payment period had already expired.
+- Exam fee will be considered not to have been paid.
+- If 112(1) comm is only to be issued after the deposit account had been set up, then EPO will automatically deduct exam fee + 50 % of exam fee as FP fee and payment will be deemed to have been received on the last day of FP period - AAD2024 5.2(a)
+
+
 ----------------------------
 
 Question 8
