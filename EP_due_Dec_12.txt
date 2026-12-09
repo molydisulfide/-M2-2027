@@ -94,12 +94,13 @@ What would happen if:
 - However, the EPO will not refund to a third party unless indicated by the party to the proceedings - OJ EPO 2019, A26
 
 (b)
-- If the purpose of the payment cannot immediately be established, the person making the payment will be requested to communicate the purpose in writing within a specified period. - GL A-X 7.1.2
+- If the purpose of the payment cannot immediately be established, the person making the payment will be requested to communicate the purpose in writing within a specified period. - GL A-X 7.1.2; R6(1) and R6(2) RFeesEPC
 
 (c)
 - As long as bank order is given before expiry of period inside EPC CS, it is considered paid on time even if it reaches EPO bank account after expiry of period. 
 - EPO may ask for evidence of date of payment - A7(3) and A7(4) RFeesEPC; GL A-X, 6.2.1 
 - If the US agency is used, the payment will be deemed to not have been made on time.
+- In the case of the US agency, renewal fee should be paid with an additional fee in the 6-month grace period - R.51(2) EPC
 
 
 
