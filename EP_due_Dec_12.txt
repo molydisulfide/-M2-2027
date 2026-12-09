@@ -85,6 +85,18 @@ What would happen if:
 (b)  the agency duly paid the renewal fee, but omitted to indicate the application number for the payment? 
 (c)  the agency gave an order to their local bank 12 days before the due date, but due to a delay in transmission the funds only entered the EPO bank account 2 days after the due date? 
 
+- Anyone can pay fees at the EPO; this includes fee agencies and they do not need authorisation under A133/R152 as the fee payment as such does not constitute an integral part of the procedure - GL A-X 1.
+- Place of business of agency does not matter.
+
+(a)
+- In that case, the payment has no legal basis as the application is deemed withdrawn at the time of payment. - GL A X 10.1.1
+- The full amount will be refunded; in principle.
+- However, the EPO will not refund to a third party unless indicated by the party to the proceedings - OJ EPO 2019, A26
+
+(b)
+
+
+
 ----------------------------
 
 Question 5
